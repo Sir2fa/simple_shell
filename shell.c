@@ -66,7 +66,7 @@
     {
         if (p->path == NULL)
         {
-            printf("[0] (nill)\n");
+            printf("[0] (nil)\n");
             fflush(stdout);
         }
         else
