@@ -115,7 +115,7 @@
      * @p: Reference to the list of paths.
      * Return: The size of the list.
      */
-     size_t env_env_len(const _list_paths *p)
+     size_t env_list_len(const _list_paths *p)
      {
         int size = 0;
 

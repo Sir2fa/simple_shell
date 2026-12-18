@@ -39,7 +39,7 @@ typedef struct _list_paths
     unsigned int len;
     struct _list_paths *next;
 }_list_paths;
-int _strcmp(char *s1, char *s2)
+int _strcmp(char *s1, char *s2);
 char *_get_env(char *name);
 void free_list(_list_paths *head);
 int _strlen(char *s);
@@ -101,13 +101,11 @@ char *get_process_id();
 char *get_status(int n);
 int is_built_in(char *line, char **line_vector, _list_paths *current,
         char *program_shell,
-        int counter, int *status, _list_paths *env, char **lines, char *argv);
+        int counter, int *status, _list_paths *env, char **lines, char **argv);
 void print_error(char *program_shell, int counter,
         char *command, int type_of_error);
 char *get_command_from_file(char *file);
 char *get_command_from_user(_list_paths *current);
-int checker_node(int argc);
+int checker_mode(int argc);
 void free_vec(char **vec);
-int add(int num1, int num2);
-
 #endif /* SHELL_H */
